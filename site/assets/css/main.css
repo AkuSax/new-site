@@ -1,0 +1,38 @@
+@font-face{font-family:STIX;src:url(/fonts/stix.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:STIX;src:url(/fonts/stix-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#1a1a1a;font:400 18px/1.5 STIX,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:56px 24px 48px}
+h1,h2,h3{font-weight:400;line-height:1.25;margin:0}
+h1{font-size:36px;margin-bottom:14px}
+h2{font-size:25px;margin:44px 0 12px}
+h3{font-size:18px;font-weight:600}
+p,ul,dl,figure{margin:0 0 14px}
+p,dd,li{text-wrap:pretty}
+a{color:#1f4e8c;text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid #1f4e8c;outline-offset:2px}
+strong{font-weight:600}
+img{max-width:100%;height:auto;display:block}
+.intro{display:grid;grid-template-columns:1fr 200px;gap:44px;align-items:start}
+.intro img{width:200px;margin-top:8px;border-radius:50%}
+.work{display:grid;grid-template-columns:170px 1fr;gap:26px;margin:0 0 30px;align-items:start}
+.work picture{display:block}.work img{width:170px;margin-top:5px}
+.work p{margin:0}.work .sum{margin-top:6px}
+.other{margin:0 0 8px}
+ul{padding-left:20px}li{margin-bottom:6px}
+dl{display:grid;grid-template-columns:104px 1fr;gap:8px 16px}dd{margin:0}
+dt{font-variant-numeric:lining-nums tabular-nums}
+.home{margin-bottom:34px}
+figure{margin:26px 0}.deck iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid #ccc}figcaption{font-size:16px;color:#444;margin-top:8px}
+pre{font-size:15px;line-height:1.5;background:#f6f6f6;padding:14px 16px;overflow-x:auto}
+table{border-collapse:collapse;margin:22px 0;border-top:1.5px solid #1a1a1a;border-bottom:1.5px solid #1a1a1a}
+th,td{padding:5px 40px 5px 0;text-align:left}td:last-child,th:last-child{padding-right:0}thead{border-bottom:1px solid #1a1a1a}th{font-weight:600}
+footer{margin-top:52px;font-size:16px;color:#555}
+@media(max-width:640px){
+ body{font-size:17px}main{padding-top:32px}h1{font-size:31px}
+ .intro{grid-template-columns:1fr;gap:20px}.intro img{order:-1;width:150px}
+ .work{grid-template-columns:96px 1fr;gap:16px}.work img{width:96px}
+ dl{grid-template-columns:84px 1fr;gap:8px 10px}
+}

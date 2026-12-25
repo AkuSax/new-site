@@ -1,0 +1,14 @@
+baseURL: https://akulsaxena.me/
+title: Akul Saxena
+languageCode: en-us
+enableRobotsTXT: true
+disableKinds: [taxonomy, term, RSS]
+markup:
+  goldmark:
+    renderer: { unsafe: true }
+  highlight: { codeFences: false }
+params:
+  description: Akul Saxena is a master's student in computer science at NYU working on machine learning for genomics.
+  email: akulsaxena04@gmail.com
+  github: https://github.com/AkuSax
+  linkedin: https://www.linkedin.com/in/akulsaxena/

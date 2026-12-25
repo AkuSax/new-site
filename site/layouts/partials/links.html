@@ -1,0 +1,6 @@
+{{- $s := slice -}}
+{{- with .Params.repo }}{{ $s = $s | append (printf `<a href="%s">code</a>` .) }}{{ end -}}
+{{- with .Params.demo }}{{ $s = $s | append (printf `<a href="%s">demo</a>` .) }}{{ end -}}
+{{- with .Params.slides }}{{ $s = $s | append (printf `<a href="%s">slides</a>` .) }}{{ end -}}
+{{- with .Params.notebook }}{{ $s = $s | append (printf `<a href="%s">notebook</a>` .) }}{{ end -}}
+{{- delimit $s " / " | safeHTML -}}

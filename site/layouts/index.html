@@ -1,0 +1,46 @@
+{{ define "main" }}
+<main>
+<header class="intro">
+  <div>
+    <h1>Akul Saxena</h1>
+    {{ .Content }}
+    <p class="links"><a href="mailto:{{ site.Params.email }}">Email</a> / <a href="/uploads/resume.pdf">CV</a> / <a href="{{ site.Params.github }}">GitHub</a> / <a href="{{ site.Params.linkedin }}">LinkedIn</a></p>
+  </div>
+  <img src="/img/akul.webp" width="400" height="400" alt="Akul Saxena">
+</header>
+
+<h2>Current research</h2>
+{{ range site.Data.cv.current }}<p><strong>{{ .title }}.</strong> {{ .text | markdownify }}</p>
+{{ end }}
+
+<h2 id="projects">Projects</h2>
+{{ $all := (site.GetPage "/projects").RegularPages.ByWeight }}
+{{ range where $all "Params.thumb" "!=" nil }}
+<article class="work">
+  <a href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true"><picture>{{ with .Params.still }}<source srcset="{{ . }}" media="(prefers-reduced-motion: reduce)">{{ end }}<img src="{{ .Params.thumb }}" alt="" loading="lazy"></picture></a>
+  <div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p><em>{{ .Params.where }}</em>, {{ .Params.year }}</p>
+    <p>{{ partial "links.html" . }}</p>
+    <p class="sum">{{ .Params.summary }}</p>
+  </div>
+</article>
+{{ end }}
+<h3 class="other">Other projects</h3>
+<ul>
+{{ range where $all "Params.thumb" "==" nil }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>, {{ .Params.year }}. {{ .Params.summary }}</li>
+{{ end }}</ul>
+
+{{ range slice (slice "experience" "Experience") (slice "education" "Education") (slice "talks" "Talks") }}
+<h2 id="{{ index . 0 }}">{{ index . 1 }}</h2>
+<dl>
+{{ range index site.Data.cv (index . 0) }}<dt>{{ .when }}</dt><dd>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .what }}{{ if .url }}</a>{{ end }}{{ if .text }}. <span>{{ .text }}</span>{{ end }}</dd>
+{{ end }}</dl>
+{{ end }}
+
+<h2>Teaching</h2>
+<p>I was a teaching assistant for the EvoDevOmics stream of UT Austin's <a href="https://fri.cns.utexas.edu/">Freshman Research Initiative</a> (2023–2024), and have tutored mathematics, biology and programming since 2019.</p>
+
+<footer>Last updated {{ now.Format "January 2006" }}</footer>
+</main>
+{{ end }}

@@ -1,0 +1,18 @@
+current:
+  - title: Predicting spatial gene expression from histology
+    text: Many models predict gene expression from H&E images. I study how much accuracy they lose on a slide they have not seen, and what is needed to recover it.
+  - title: Denoising perturbation effects in Perturb-seq
+    text: Perturb-seq estimates each perturbation's effect from few, noisy cells. I benchmark empirical-Bayes shrinkage estimators and regression baselines on held-out perturbations. With Romain Lopez.
+experience:
+  - { when: "2026–", what: "Research Assistant, Biological Machine Learning group, NYU" }
+  - { when: "2026", what: "Bioinformatics Intern, BillionToOne", text: "Quality metrics for copy-number calling in prenatal sequencing, and the dashboard used to review them." }
+  - { when: "2025–2026", what: "Undergraduate Researcher, DMIC Lab, UT Austin", text: "Deep learning for lung CT registration and synthesis." }
+  - { when: "2023–2025", what: "Research Assistant, Houston Methodist", text: "Models of tumor growth and drug response, and a meta-analysis of over 500 pharmacokinetic studies. With Prashant Dogra." }
+  - { when: "2022–2024", what: "Undergraduate Researcher and Peer Mentor, Freshman Research Initiative, UT Austin", text: "Tag-Seq analysis in stickleback. Mentored more than 30 students." }
+education:
+  - { when: "2026–2028", what: "M.S. Computer Science, New York University (expected)" }
+  - { when: "2022–2026", what: "B.S. Computational Biology and B.S. Mathematics, University of Texas at Austin" }
+talks:
+  - { when: "2026", what: "Deconvolving blood methylation when the reference is wrong", url: "/talks/methylation-deconvolution/", text: "CSCI-GA.3033, NYU." }
+  - { when: "2025", what: "Algorithmic foundations in sequence alignment and clustering with DIAMOND", url: "/talks/diamond/", text: "BIO 394M, UT Austin." }
+  - { when: "2023", what: "Comparative alignment for Tag-Seq mapping", url: "/talks/tag-seq/", text: "BIO 377, UT Austin. With Ryan Davis and Ky Nguyen." }
